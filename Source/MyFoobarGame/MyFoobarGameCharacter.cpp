@@ -141,5 +141,7 @@ void AMyFoobarGameCharacter::BeginPlay()
 	if (GetCharacterMovement())
 	{
 		GetCharacterMovement()->MaxWalkSpeed = 2000.0f;
+		// Увеличиваем высоту прыжка с 420.0f (стандарт) до 1000.0f
+		GetCharacterMovement()->JumpZVelocity = 1000.0f;
 	}
 }
